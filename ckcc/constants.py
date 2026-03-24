@@ -126,6 +126,9 @@ PSBT_GLOBAL_FALLBACK_LOCKTIME       = const(0x03)
 PSBT_GLOBAL_INPUT_COUNT             = const(0x04)
 PSBT_GLOBAL_OUTPUT_COUNT            = const(0x05)
 PSBT_GLOBAL_TX_MODIFIABLE           = const(0x06)
+# BIP-375 (Silent Payments)
+PSBT_GLOBAL_SP_ECDH_SHARE           = const(0x07)
+PSBT_GLOBAL_SP_DLEQ                 = const(0x08)
 # BIP-322
 PSBT_GLOBAL_GENERIC_SIGNED_MESSAGE  = const(0x09)
 
@@ -161,6 +164,12 @@ PSBT_IN_TAP_MERKLE_ROOT             = const(0x18)
 PSBT_IN_MUSIG2_PARTICIPANT_PUBKEYS  = const(0x1a)
 PSBT_IN_MUSIG2_PUB_NONCE            = const(0x1b)
 PSBT_IN_MUSIG2_PARTIAL_SIG          = const(0x1c)
+# BIP-375 (Silent Payments)
+PSBT_IN_SP_ECDH_SHARE               = const(0x1d)
+PSBT_IN_SP_DLEQ                     = const(0x1e)
+# BIP-376 (Spend Silent Payment outputs)
+PSBT_IN_SP_SPEND_BIP32_DERIVATION   = const(0x1f)
+PSBT_IN_SP_TWEAK                    = const(0x20)
 
 # OUTPUTS ===
 PSBT_OUT_REDEEM_SCRIPT 	            = const(0x00)
@@ -174,6 +183,9 @@ PSBT_OUT_TAP_INTERNAL_KEY           = const(0x05)
 PSBT_OUT_TAP_TREE                   = const(0x06)
 PSBT_OUT_TAP_BIP32_DERIVATION       = const(0x07)
 PSBT_OUT_MUSIG2_PARTICIPANT_PUBKEYS = const(0x08)
+# BIP-375 (Silent Payments)
+PSBT_OUT_SP_V0_INFO                 = const(0x09)
+PSBT_OUT_SP_V0_LABEL                = const(0x0a)
 
 RFC_SIGNATURE_TEMPLATE = '''\
 -----BEGIN BITCOIN SIGNED MESSAGE-----
