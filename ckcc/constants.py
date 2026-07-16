@@ -170,6 +170,9 @@ PSBT_IN_SP_DLEQ                     = const(0x1e)
 # BIP-376 (Spend Silent Payment outputs)
 PSBT_IN_SP_SPEND_BIP32_DERIVATION   = const(0x1f)
 PSBT_IN_SP_TWEAK                    = const(0x20)
+# MuSig2 + Silent Payments: per-participant ECDH share and DLEQ proof
+PSBT_IN_SP_PARTIAL_ECDH_SHARE       = const(0x21)
+PSBT_IN_SP_PARTIAL_DLEQ             = const(0x22)
 
 # OUTPUTS ===
 PSBT_OUT_REDEEM_SCRIPT 	            = const(0x00)
